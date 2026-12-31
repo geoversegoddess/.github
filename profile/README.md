@@ -1,6 +1,6 @@
 # Geoverse Goddess
 
-Open-source Python tools for aerodynamics research, from the first line of a run matrix to results you can trace.
+Open-source Python tools for aerospace research, from the first line of a run matrix to results you can trace.
 
 Simulations are easy to run and hard to trust six months later. These libraries keep the setup, the solver version and the results together, so you can see where a number came from.
 
